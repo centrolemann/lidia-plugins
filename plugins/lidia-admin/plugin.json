@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lidia-admin",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Ferramentas de análise de dados da LidIA: banco do aplicativo e bases da educação brasileira, com SQL somente leitura. Requer conta de administrador da LidIA.",
   "author": {
     "name": "Centro Lemann",

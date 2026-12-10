@@ -1,7 +1,8 @@
 {
   "name": "lidia",
   "displayName": "LidIA",
-  "version": "0.4.7",
+  "version": "0.4.8",
+  "icon": "./assets/logo.png",
   "description": "Consulte a LidIA, a assistente do Centro Lemann para dados da educação pública brasileira (IDEB, SAEB, Censo Escolar e mais), e receba a resposta com gráficos e o link para continuar a conversa na LidIA.",
   "author": {
     "name": "Centro Lemann",

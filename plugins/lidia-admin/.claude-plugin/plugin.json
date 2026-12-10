@@ -1,7 +1,8 @@
 {
   "name": "lidia-admin",
   "displayName": "LidIA Admin",
-  "version": "0.4.3",
+  "version": "0.4.4",
+  "icon": "./assets/logo.png",
   "description": "Ferramentas de análise de dados da LidIA: banco do aplicativo e bases da educação brasileira, com SQL somente leitura. Requer conta de administrador da LidIA.",
   "author": {
     "name": "Centro Lemann",
@@ -9,6 +10,10 @@
     "url": "https://lidia.centrolemann.org.br"
   },
   "homepage": "https://lidia.centrolemann.org.br",
+  "privacyPolicyUrl": "https://lidia.centrolemann.org.br/privacidade",
+  "supportUrl": "https://lidia.centrolemann.org.br/suporte",
+  "documentationUrl": "https://github.com/centrolemann/lidia-plugins/blob/main/plugins/lidia-admin/README.md",
+  "termsOfServiceUrl": "https://lidia.centrolemann.org.br/termos",
   "repository": "https://github.com/centrolemann/lidia-plugins",
   "license": "MIT",
   "keywords": [

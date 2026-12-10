@@ -4,6 +4,12 @@ O LidIA Admin permite análises somente leitura do banco do aplicativo LidIA e d
 
 ## Conectar e usar
 
+No Claude Code, instale em um passo:
+
+```
+/plugin install lidia-admin --marketplace centrolemann/lidia-plugins
+```
+
 Instale este plugin e conecte uma conta da LidIA pelo login OAuth. As ferramentas exigem perfil de administrador: outras contas podem conectar, mas recebem uma mensagem de acesso restrito ao chamar ferramentas. Contas de revisão explicitamente autorizadas acessam somente dados sintéticos do aplicativo em um esquema isolado.
 
 A skill `analisar-dados-lidia` orienta o assistente a escolher a fonte adequada e escrever SQL somente leitura. O conector usa https://lidia.centrolemann.org.br/api/mcp/admin.

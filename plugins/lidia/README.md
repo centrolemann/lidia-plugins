@@ -4,6 +4,12 @@ A LidIA é a assistente do Centro Lemann para profissionais da educação públi
 
 ## Conectar e usar
 
+No Claude Code, instale em um passo:
+
+```
+/plugin install lidia --marketplace centrolemann/lidia-plugins
+```
+
 Instale este plugin e conecte uma conta da LidIA pelo login OAuth. Uma conta da LidIA é necessária; o plugin não exige perfil de administrador. Cada pergunta cria ou continua uma conversa salva nessa conta, e há um limite diário de novas conversas.
 
 Exemplos:
