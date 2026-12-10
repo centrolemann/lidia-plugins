@@ -1,8 +1,8 @@
 {
   "name": "lidia-admin",
   "displayName": "LidIA Admin",
-  "version": "0.4.4",
-  "icon": "./assets/logo.png",
+  "version": "0.4.5",
+  "icon": "./.claude-plugin/icon.png",
   "description": "Ferramentas de análise de dados da LidIA: banco do aplicativo e bases da educação brasileira, com SQL somente leitura. Requer conta de administrador da LidIA.",
   "author": {
     "name": "Centro Lemann",

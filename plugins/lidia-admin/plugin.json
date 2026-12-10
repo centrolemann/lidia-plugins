@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lidia-admin",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "description": "Ferramentas de análise de dados da LidIA: banco do aplicativo e bases da educação brasileira, com SQL somente leitura. Requer conta de administrador da LidIA.",
   "author": {
     "name": "Centro Lemann",
@@ -36,9 +36,9 @@
           "How many non-deleted conversations exist in the sample database?",
           "Show the application schema, then count users by municipality."
         ],
-        "logo": "./assets/logo.png",
+        "logo": "./.claude-plugin/icon.png",
         "termsOfServiceURL": "https://lidia.centrolemann.org.br/termos",
-        "composerIcon": "./assets/logo.png"
+        "composerIcon": "./.claude-plugin/icon.png"
       },
       "publication": {
         "translations": {
